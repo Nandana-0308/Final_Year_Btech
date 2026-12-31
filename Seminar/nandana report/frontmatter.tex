@@ -1,0 +1,41 @@
+
+%
+%   Redefining plain page style
+%  
+\fancypagestyle{plain}{%
+\fancyhf{} % clear all header and footer fields
+\fancyhead[L]{{\small \vtitle}}
+%\fancyhead[R]{\bf \thepage}
+\fancyfoot[R]{\bfseries \thepage} 
+\fancyfoot[C]%
+{\scriptsize Department of \vdept}
+%\fancyfoot[R]%
+%{\includegraphics[width=0.75cm]{IESLogo.JPEG}}%
+%\fancyfoot[C]{ }%
+\renewcommand{\headrulewidth}{1pt}%
+\renewcommand{\footrulewidth}{0.5pt}%
+}%
+%
+\pagestyle{empty}
+%
+%
+\input{titlepageKTU}
+%
+%\input{institutecertificate}
+\newpage
+%
+\clearpage
+%
+%\addcontentsline{toc}{chapter}{DECLARATION}
+%\input{declaration}
+\clearpage
+%
+\addcontentsline{toc}{chapter}{CERTIFICATE}
+\input{certificate}
+\clearpage
+%
+\addcontentsline{toc}{chapter}{ACKNOWLEDGEMENT}
+\input{acknowledgment}
+%
+\clearpage
+%
